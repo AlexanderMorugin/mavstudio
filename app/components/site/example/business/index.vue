@@ -53,6 +53,8 @@ const props = defineProps<{
 
 <style lang="scss" scoped>
 .siteExampleUiBusiness {
+  border: 5px solid $green-one;
+
   &__top {
     position: relative;
     height: 700px;

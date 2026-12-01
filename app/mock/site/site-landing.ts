@@ -81,6 +81,7 @@ export const siteLanding = {
   ],
 
   example: {
+    slug: `example-${siteName}`,
     title: "Образец лендинга",
     subtitle: "Одностраничные сайты могут быть разного дизайна и наполнения.",
 

@@ -14,9 +14,7 @@
             :alt="props.review?.userName"
             class="reviewListCard__image"
           />
-          <span v-if="!props.review?.userAvatar">{{
-            props.review?.userNameFirstLetter
-          }}</span>
+          <span v-if="!props.review?.userAvatar">{{ firstNameLetter }}</span>
         </div>
         <div>
           <span class="reviewListCard__userName">{{
@@ -40,6 +38,8 @@ import type { IReview } from "~/types/review";
 const props = defineProps<{
   review: IReview | undefined;
 }>();
+
+const firstNameLetter = computed(() => props.review?.userName.slice(0, 1));
 </script>
 
 <style lang="scss" scoped>

@@ -24,3 +24,7 @@ export const SITE_TITLE = `Сайты ${COMPANY_NAME}`;
 export const SITE_DESCRIPTION = `Сайты ${COMPANY_NAME}`;
 export const SITE_IMAGE =
   "https://mavstudio.ru/img/meta/meta-site-1200-630.jpg";
+
+export const BOOK_TITLE = "Книги";
+export const BOOK_DESCRIPTION = "Моя библиотека";
+export const BOOK_IMAGE = "";

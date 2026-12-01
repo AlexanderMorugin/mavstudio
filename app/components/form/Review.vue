@@ -170,7 +170,6 @@ const submitReview = () => {
   overflow: hidden;
   padding: 20px;
   animation: back 1.5s cubic-bezier(0.1, 0, 0.1, 1);
-  // overflow-y: auto;
 
   &__one {
     animation: slide 0.8s cubic-bezier(0.1, 0, 0.1, 1);
@@ -191,10 +190,6 @@ const submitReview = () => {
     color: $white-mask-one;
     margin-top: 40px;
   }
-
-  // &__container {
-  //   // overflow-y: scroll;
-  // }
 }
 
 @keyframes back {

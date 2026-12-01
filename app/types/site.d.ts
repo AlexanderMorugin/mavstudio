@@ -139,6 +139,7 @@ export interface ISiteExampleReview {
 }
 
 export interface ISiteExample {
+  slug: string;
   title: string;
   subtitle: string;
   background: ISiteExampleBackground;

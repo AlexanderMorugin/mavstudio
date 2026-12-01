@@ -11,7 +11,13 @@
   <ContainerPage desktopPadding>
     <SiteDescription :description="siteDataFetch!.siteData.description" />
   </ContainerPage>
-  <SiteExample :siteData="siteDataFetch!.siteData" />
+  <!-- <SiteExample :siteData="siteDataFetch!.siteData" /> -->
+
+  <h1>{{ siteDataFetch!.siteData.name }}</h1>
+  <NuxtLink
+    :to="`${siteDataFetch!.siteData.name}/${siteDataFetch!.siteData.example.slug}`"
+    >{{ siteDataFetch!.siteData.example.slug }}</NuxtLink
+  >
 
   <ContainerPage desktopPadding>
     <SiteDescription
