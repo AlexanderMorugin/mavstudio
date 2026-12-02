@@ -19,10 +19,9 @@
         :authorRoute="`/book/author/${props.book.author.slug}`"
       />
 
-      <ParagraphNormal
-        >{{ props.book.yearBook }} г.&nbsp;&nbsp;&nbsp;{{
-          props.book.publisher
-        }}</ParagraphNormal
+      <span class="bookListCard__span"
+        >{{ props.book.form }}. {{ props.book.publisher }}.
+        {{ props.book.yearBook }} г.</span
       >
     </div>
   </div>
@@ -43,18 +42,38 @@ const props = defineProps<{
   gap: 20px;
 
   @media (max-width: 576px) {
-    grid-template-columns: 60px 1fr;
+    grid-template-columns: 1fr;
     gap: 10px;
   }
 
   &__image {
     width: 100%;
+    object-fit: cover;
+
+    @media (max-width: 576px) {
+      height: 200px;
+    }
+
+    @media (max-width: 389px) {
+      height: 160px;
+    }
   }
 
   &__text {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 2px;
+
+    @media (max-width: 576px) {
+      gap: 6px;
+    }
+  }
+
+  &__span {
+    font-size: 14px;
+    line-height: 1.2;
+    color: $white-mask-one;
+    padding-top: 4px;
   }
 }
 </style>

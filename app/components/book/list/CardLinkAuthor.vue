@@ -13,13 +13,17 @@ const props = defineProps<{
 
 <style lang="scss" scoped>
 .bookListCardLinkAuthor {
+  display: block;
+  width: fit-content;
   line-height: 1.2;
+  text-decoration: 1px underline dashed $white-mask-three;
+  text-underline-offset: 4px;
   color: $orange-four;
-  // text-decoration: underline;
   transition: 0.2s ease;
 
   &:hover {
-    color: $white-one;
+    color: $white-mask-one;
+    text-decoration: 1px underline dashed $white-one;
   }
 }
 </style>

@@ -1,12 +1,12 @@
 <template>
-  <div class="emblaProductImageThumbs">
+  <div class="emblaDots">
     <div
       v-for="item in props.itemList"
       :key="item.id"
       :class="[
-        'emblaProductImageThumbs__button',
+        'emblaDots__button',
         {
-          emblaProductImageThumbs__button_active: props.activeThumb === item.id,
+          emblaDots__button_active: props.activeThumb === item.id,
         },
       ]"
       @click="emits('goToSlide', item)"
@@ -28,7 +28,7 @@ const emits = defineEmits<{
 </script>
 
 <style lang="scss" scoped>
-.emblaProductImageThumbs {
+.emblaDots {
   display: flex;
   justify-content: center;
   align-items: center;

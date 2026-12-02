@@ -32,8 +32,14 @@
       </div>
     </div>
 
-    <EmblaDots
+    <!-- <EmblaDots
       v-if="props.listData.length > 1"
+      :itemList="props.listData"
+      :activeThumb="activeThumb"
+      @goToSlide="goToSlide"
+    /> -->
+    <EmblaDots
+      v-if="dots"
       :itemList="props.listData"
       :activeThumb="activeThumb"
       @goToSlide="goToSlide"
@@ -49,13 +55,15 @@ import type { ISiteExampleCarousel } from "~/types/site";
 
 const props = defineProps<{
   listData: ISiteExampleCarousel[];
+  dots?: boolean;
+  autoplay?: boolean;
 }>();
 
 const [emblaRef, emblaApi] = useEmblaCarousel(
   {
     loop: true,
   },
-  [Autoplay()],
+  props.autoplay ? [Autoplay()] : "",
 );
 
 const activeThumb = ref(0);
@@ -105,7 +113,7 @@ onMounted(() => {
 </script>
 
 <style lang="scss" scoped>
-.siteExampleUiMainCarousel {
+.emblaOneCardCarousel {
   position: relative;
   margin-top: 40px;
   margin-bottom: 20px;

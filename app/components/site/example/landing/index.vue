@@ -17,13 +17,21 @@
     </ContainerPage>
   </div>
 
-  <SiteExampleUiMainCarousel :listData="props.siteData.example.carousel" />
+  <EmblaOneCardCarousel
+    v-if="props.siteData.example.carousel"
+    :listData="props.siteData.example.carousel"
+    dots
+    autoplay
+  />
 
   <div class="siteExampleUiLanding">
     <SiteExampleUiBackgroundLanding
       :background="props.siteData.example.background"
     />
-    <SiteExampleUiMainBlock :siteDataBlock="props.siteData.example.block" />
+    <SiteExampleUiMainBlock
+      v-if="props.siteData.example.block"
+      :siteDataBlock="props.siteData.example.block"
+    />
     <SiteExampleUiFooter
       :siteName="props.siteData.name"
       :navData="props.siteData.example.nav"

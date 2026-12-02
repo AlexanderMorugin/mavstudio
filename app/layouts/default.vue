@@ -28,7 +28,7 @@
   }
   .content {
     position: relative;
-    overflow-x: hidden;
+    // overflow-x: hidden; // делает вертикальный скролл в списке книг http://localhost:3000/book
   }
 }
 </style>

@@ -1,5 +1,5 @@
 <template>
-  <div class="siteExampleUiMainCarouselCard">
+  <div class="emblaFullScreenImageCard">
     <picture>
       <source media="(max-width: 767px)" :srcset="props.image768" />
       <source media="(max-width: 1023px)" :srcset="props.image1024" />
@@ -10,11 +10,11 @@
       <img
         :src="props.image768"
         :alt="props.title"
-        class="siteExampleUiMainCarouselCard__image"
+        class="emblaFullScreenImageCard__image"
       />
     </picture>
 
-    <span class="siteExampleUiMainCarouselCard__title">{{ props.title }}</span>
+    <span class="emblaFullScreenImageCard__title">{{ props.title }}</span>
   </div>
 </template>
 
@@ -30,7 +30,7 @@ const props = defineProps<{
 </script>
 
 <style lang="scss" scoped>
-.siteExampleUiMainCarouselCard {
+.emblaFullScreenImageCard {
   position: relative;
   height: 700px;
   user-select: none;
@@ -53,7 +53,6 @@ const props = defineProps<{
     width: 80%;
     font-family: "Montserrat-SemiBold", sans-serif;
     font-size: 32px;
-    // color: $orange-mask-one;
     text-align: center;
 
     @media (max-width: 576px) {

@@ -5,6 +5,7 @@
       { paragraphNormal_center: props.center },
       { paragraphNormal_uppercase: props.uppercase },
       { paragraphNormal_black: props.black },
+      { paragraphNormal_grey: props.grey },
     ]"
   >
     <slot />
@@ -16,6 +17,7 @@ const props = defineProps<{
   center?: boolean;
   uppercase?: boolean;
   black?: boolean;
+  grey?: boolean;
 }>();
 </script>
 
@@ -26,6 +28,10 @@ const props = defineProps<{
 
   &_black {
     color: $black-one;
+  }
+
+  &_grey {
+    color: $white-mask-one;
   }
 
   @media (max-width: 389px) {

@@ -21,5 +21,9 @@ const props = defineProps<{
   display: flex;
   flex-direction: column;
   gap: 40px;
+
+  @media (max-width: 576px) {
+    gap: 60px;
+  }
 }
 </style>

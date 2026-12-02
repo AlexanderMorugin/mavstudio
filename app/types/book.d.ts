@@ -6,8 +6,11 @@ export interface ISizeBook {
 export interface IImageBook {
   id: number;
   title: string;
-  image3000: string;
-  image1000: string;
+  image3840: string;
+  image1920: string;
+  image1280: string;
+  image1024: string;
+  image768: string;
   image500: string;
 }
 
